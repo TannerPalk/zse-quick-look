@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ZSE Quick Look</title>
+<meta name="claude:search" content="ZSE Quick Look is a picture-first cheat sheet website for controlling Seattle ARTCC (vZSE) on VATSIM. A controller looks up handoff gates and altitudes on maps, CRC commands as scope pictures, scratchpads, frequencies, taxiway and gate maps, airspace and runway flows for SEA, S46, PDX, P80, Boeing Field, Spokane and Seattle Center, plus SEA and PDX D-ATIS boards, METARs and forecasts. It has a dark green and blue look, real photos of the airports and one search box. Other names: IDS, information display system, controller quick reference.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Handoff altitudes and releases, CRC commands, airspace and field info for controlling Seattle on VATSIM.">
+<meta name="theme-color" content="#0f2c35">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main" onclick="document.getElementById('main').focus();return false">Skip to content</a>
+<header id="top">
+  <div class="bar">
+    <a class="brand" href="#home" aria-label="ZSE Quick Look, home"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34"><circle class="h3" cx="4" cy="30" r="1.800"/><circle class="h2" cx="7" cy="27" r="2.300"/><circle class="t" cx="12" cy="22" r="5"/><path d="M15.500 18.500L24 10"/><path d="M24 10h7M24 5h7"/></svg><span>ZSE Quick Look</span></a>
+    <button type="button" class="sbtn" data-search aria-label="Search"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 22 22"><circle cx="9.500" cy="9.500" r="6.500"/><path d="M14.500 14.500L20 20"/></svg><span>Search</span><kbd>/</kbd></button>
+    <div class="flows" role="group" aria-label="Runway flow"><button type="button" class="flow" data-f="sea"></button><button type="button" class="flow" data-f="pdx"></button></div>
+  </div>
+  <nav id="nav" aria-label="Pages"><a href="#home">Home</a><a href="#handoffs">Handoffs</a><a href="#commands">Commands</a><a href="#airspace">Airspace</a><a href="#wake">Wake</a><a href="#weather">Weather</a><i></i><a href="#sea">SEA</a><a href="#s46">S46</a><a href="#pdx">PDX</a><a href="#p80">P80</a><a href="#center">Center</a><a href="#bfi">BFI</a><a href="#geg">GEG</a><a href="#fields">Fields</a><i></i><a href="#docs">Docs</a></nav>
+</header>
+<main id="main" tabindex="-1"><noscript><p style="padding:24px">This site draws everything with JavaScript. Turn it on to see the maps.</p></noscript></main>
+<footer id="foot"><p>For VATSIM only. Not for real-world navigation or air traffic control, and not the official vZSE site.</p><p><a href="#docs">ZSE documents</a> <a href="#credits">Photo and data credits</a></p></footer>
+<div id="search" hidden role="dialog" aria-modal="true" aria-label="Search">
+  <div class="sbox"><div class="sin"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22"><circle cx="9.500" cy="9.500" r="6.500"/><path d="M14.500 14.500L20 20"/></svg><input id="q" type="text" role="combobox" aria-expanded="true" aria-controls="results" aria-autocomplete="list" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Gate, frequency, command, airport"><button type="button" data-close>Close</button></div><ul id="results" role="listbox" aria-label="Results"></ul></div>
+</div>
+<div id="say" class="vh" aria-live="polite"></div>
+<script src="data/ops.js"></script>
+<script src="data/docs.js"></script>
+<script src="data/handoffs.js"></script>
+<script src="data/fixes.js"></script>
+<script src="data/runways.js"></script>
+<script src="data/aerial.js"></script>
+<script src="data/taxi.js"></script>
+<script src="data/gates.js"></script>
+<script src="data/wx.js"></script>
+<script src="data/credits.js"></script>
+<script src="data/geo.js"></script>
+<script src="data/airspace-center.js"></script>
+<script src="data/airspace-tracon.js"></script>
+<script src="js/core.js"></script>
+<script src="js/figures.js"></script>
+<script src="js/wx.js"></script>
+<script src="js/aerial.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/gates.js"></script>
+<script src="js/seattle.js"></script>
+<script src="js/places.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
